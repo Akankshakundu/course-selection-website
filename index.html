@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Selection Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Course Selection Portal</h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Course Section -->
+    <section class="course-container">
+
+        <!-- Course 1 -->
+        <div class="course-card">
+            <h2>Web Development</h2>
+            <p>Learn HTML, CSS, JavaScript and build websites.</p>
+            <p><strong>Course Code:</strong> WD101</p>
+            <p><strong>Instructor:</strong> Computer Science Department</p>
+
+            <button onclick="selectCourse('Web Development')">
+                Select Course
+            </button>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="course-card">
+            <h2>Python Programming</h2>
+            <p>Understand Python basics and advanced concepts.</p>
+            <p><strong>Course Code:</strong> PY102</p>
+            <p><strong>Instructor:</strong> IT Department</p>
+
+            <button onclick="selectCourse('Python Programming')">
+                Select Course
+            </button>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="course-card">
+            <h2>Data Structures</h2>
+            <p>Learn stacks, queues, trees, graphs, and algorithms.</p>
+            <p><strong>Course Code:</strong> DS103</p>
+            <p><strong>Instructor:</strong> Engineering Department</p>
+
+            <button onclick="selectCourse('Data Structures')">
+                Select Course
+            </button>
+        </div>
+
+        <!-- Course 4 -->
+        <div class="course-card">
+            <h2>Database Management</h2>
+            <p>Study SQL, database design, and data handling.</p>
+            <p><strong>Course Code:</strong> DB104</p>
+            <p><strong>Instructor:</strong> Information Systems Department</p>
+
+            <button onclick="selectCourse('Database Management')">
+                Select Course
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Selected Course Display -->
+    <section class="selected-course">
+        <h2 id="result">
+            No Course Selected
+        </h2>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Course Selection Portal | College Assignment
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
